@@ -1,0 +1,4 @@
+# Program magazynowy Studio WMS.net 
+wspiera firmy w ewidencji towarów w magazynach wysokiego składowania. Dzięki temu programowi, zarządzanie takimi magazynami staje się bardziej efektywne, ponieważ obsługa wysokiego składowania wymaga innych narzędzi niż zwykły program magazynowy.
+
+Oprogramowanie magazynowe SoftwareStudio dedykowane jest nie tylko firmom handlowym czy produkcyjnym, ale także przedsiębiorstwom logistycznym oraz świadczącym usługi 3PL. Dzięki niemu firmy mogą lepiej organizować operacje magazynowe, korzystając z outsourcingu usług składowania. WMS program magazynowy sprawia, że obsługa magazynu staje się bardziej przejrzysta, a zarządzanie danymi towarowymi łatwiejsze i szybsze.
